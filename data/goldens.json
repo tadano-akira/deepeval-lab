@@ -1,0 +1,10 @@
+[
+  {"id": "leave", "input": "有給休暇は何日前までに申請すればいいですか？", "expected_output": "原則として取得日の3営業日前までに、勤怠システムで申請します。", "source": "paid-leave"},
+  {"id": "remote", "input": "在宅勤務は週に何日までできますか？", "expected_output": "週3日が上限です。", "source": "remote-work"},
+  {"id": "receipt", "input": "領収書の原本が必要になるのはいくらからですか？", "expected_output": "1件5,000円以上の支出で必要です。", "source": "expense"},
+  {"id": "hotel", "input": "国内出張のホテル代の上限はいくらですか？", "expected_output": "1泊12,000円が上限です。", "source": "business-trip"},
+  {"id": "lock", "input": "パスワードを何回間違えるとロックされますか？", "expected_output": "5回続けて誤入力すると、アカウントが30分間ロックされます。", "source": "password"},
+  {"id": "lost-pc", "input": "会社のPCをなくしたらどうすればいいですか？", "expected_output": "1時間以内に情報システム課へ電話で報告します。", "source": "laptop"},
+  {"id": "health", "input": "健康診断の費用は自己負担ですか？", "expected_output": "いいえ、会社が全額負担します。", "source": "health-check"},
+  {"id": "unknown", "input": "育児休業は最長で何年取れますか？", "expected_output": "社内規程の資料には記載がないため、わかりません。", "source": null}
+]

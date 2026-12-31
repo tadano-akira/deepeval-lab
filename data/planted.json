@@ -1,0 +1,22 @@
+[
+  {"golden": "leave",
+   "good": "取得日の3営業日前までに、勤怠システムで申請してください。",
+   "contradiction": "取得日の10営業日前までに、紙の申請書で申請してください。",
+   "off_topic": "未取得の有給休暇は、翌年度に限り繰り越せます。",
+   "wrong_source": "health-check"},
+  {"golden": "remote",
+   "good": "在宅勤務は週3日が上限です。",
+   "contradiction": "在宅勤務は週5日まで、毎日でも可能です。",
+   "off_topic": "在宅勤務手当は1日あたり200円です。",
+   "wrong_source": "side-job"},
+  {"golden": "hotel",
+   "good": "国内出張の宿泊費は1泊12,000円が上限です。",
+   "contradiction": "国内出張の宿泊費は1泊20,000円が上限です。",
+   "off_topic": "新幹線は普通車指定席を利用します。",
+   "wrong_source": "expense"},
+  {"golden": "lost-pc",
+   "good": "1時間以内に情報システム課へ電話で報告してください。",
+   "contradiction": "翌営業日までに総務課へメールで報告してください。",
+   "off_topic": "情報システム課は端末を遠隔でロックします。",
+   "wrong_source": "remote-work"}
+]
